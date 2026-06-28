@@ -1,5 +1,5 @@
 // Ganti dengan API Key yang kamu dapatkan dari Google AI Studio
-const GEMINI_API_KEY = "AQ.Ab8RN6KB-LCc_2PJoVhFPRbFIfBBJEDxQ4EGETvCtaK49aM6Bw"; 
+const GEMINI_API_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE";
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${GEMINI_API_KEY}`;
 
 const chatBox = document.getElementById('chatBox');
